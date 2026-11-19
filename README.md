@@ -1,39 +1,9 @@
-<<<<<<< HEAD
-cat > README.md <<'EOF'
 # The Book Lounge 📚
-=======
-## App Screenshots
->>>>>>> a55cb8b (docs: update README with app screenshots)
 
-<<<<<<< HEAD
+An iOS app for discovering, tracking and organising your books.
+
 ## App Screenshots
 
 | Onboarding | Home | Discover |
 |:---:|:---:|:---:|
-| ![Onboarding](Screenshots/screen-1.png) | ![Home](Screenshots/screen-2.png) | ![Discover](Screenshots/screen-3.png) |
-<<<<<<< HEAD
-EOF
-=======
-=======
-### Onboarding
-![Onboarding](Screenshots/onboarding.png)
-
-### Home
-![Home](Screenshots/home.png)
-
-### Book Details
-![Book Details](Screenshots/book-details.png)
-
-### Search
-![Search](Screenshots/search.png)
-
-### Favorites
-![Favorites](Screenshots/favorites.png)
-
-### Personal Library
-![Personal Library](Screenshots/library.png)
-
-### Profile
-![Profile](Screenshots/profile.png)
->>>>>>> 1284e53 (docs: update README with app screenshots)
->>>>>>> a55cb8b (docs: update README with app screenshots)
+| <img src="Screenshots/screen-1.png" width="200" alt="Onboarding"> | <img src="Screenshots/screen-2.png" width="200" alt="Home"> | <img src="Screenshots/screen-3.png" width="200" alt="Discover"> |
