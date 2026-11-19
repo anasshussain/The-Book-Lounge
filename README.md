@@ -1,41 +1,22 @@
-# The Book Lounge 📚
+## App Screenshots
 
-A modern native iOS book application built with Swift and SwiftUI.
+### Onboarding
+![Onboarding](Screenshots/onboarding.png)
 
-## Tech Stack
-- Swift
-- SwiftUI
-- Xcode
+### Home
+![Home](Screenshots/home.png)
 
-## Architecture
-- Clean Architecture
-- MVVM
-- Repository Pattern
-- Use Cases
-- Dependency Management
+### Book Details
+![Book Details](Screenshots/book-details.png)
 
-## Features
-- Onboarding
-- Authentication
-- Book Discovery
-- Book Categories
-- Book Details
-- Search
-- Favorites
-- Personal Library
-- User Profile
+### Search
+![Search](Screenshots/search.png)
 
-## Project Structure
-- App/
-- Core/
-- Data/
-- Domain/
-- Feature/
-- Shared/
-- Resources/
+### Favorites
+![Favorites](Screenshots/favorites.png)
 
-## Getting Started
-1. Clone this repository.
-2. Open `The Book Lounge.xcodeproj` in Xcode.
-3. Select an iOS Simulator.
-4. Press `Cmd + R` to run.
+### Personal Library
+![Personal Library](Screenshots/library.png)
+
+### Profile
+![Profile](Screenshots/profile.png)
