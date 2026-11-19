@@ -1,22 +1,7 @@
+# The Book Lounge 📚
+
 ## App Screenshots
 
-### Onboarding
-![Onboarding](Screenshots/onboarding.png)
-
-### Home
-![Home](Screenshots/home.png)
-
-### Book Details
-![Book Details](Screenshots/book-details.png)
-
-### Search
-![Search](Screenshots/search.png)
-
-### Favorites
-![Favorites](Screenshots/favorites.png)
-
-### Personal Library
-![Personal Library](Screenshots/library.png)
-
-### Profile
-![Profile](Screenshots/profile.png)
+| Onboarding | Home | Discover |
+|:---:|:---:|:---:|
+| ![Onboarding](Screenshots/screen-1.png) | ![Home](Screenshots/screen-2.png) | ![Discover](Screenshots/screen-3.png) |
