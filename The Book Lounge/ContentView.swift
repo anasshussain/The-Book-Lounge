@@ -2,7 +2,7 @@
 //  ContentView.swift
 //  The Book Lounge
 //
-//  Created by Nest on 14/11/2026.
+//  Created by Anas on 14/11/2026.
 //
 
 import SwiftUI
@@ -10,10 +10,10 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
+            Image(systemName: "ios.fill")
                 .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+                .foregroundStyle(.black)
+            Text("Hello, Anas king!")
         }
         .padding()
     }

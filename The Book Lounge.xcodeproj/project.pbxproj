@@ -10,10 +10,67 @@
 		4CD0E80930A849A2001C4176 /* The Book Lounge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "The Book Lounge.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4CD0E94130AC98F6001C4176 /* Exceptions for "Feature" folder in "The Book Lounge" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+			);
+			target = 4CD0E80830A849A2001C4176 /* The Book Lounge */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		4CD0E94230AC98FC001C4176 /* Exceptions for "Feature" folder in "Copy Bundle Resources" phase from "The Book Lounge" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 4CD0E80730A849A2001C4176 /* Resources */;
+			membershipExceptions = (
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4CD0E80B30A849A2001C4176 /* The Book Lounge */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "The Book Lounge";
+			sourceTree = "<group>";
+		};
+		4CD0E81730A84B43001C4176 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		4CD0E81830A84B4E001C4176 /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		4CD0E81930A84B54001C4176 /* Feature */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4CD0E94130AC98F6001C4176 /* Exceptions for "Feature" folder in "The Book Lounge" target */,
+				4CD0E94230AC98FC001C4176 /* Exceptions for "Feature" folder in "Copy Bundle Resources" phase from "The Book Lounge" target */,
+			);
+			path = Feature;
+			sourceTree = "<group>";
+		};
+		4CD0E82030A84D77001C4176 /* Data */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Data;
+			sourceTree = "<group>";
+		};
+		4CD0E82830A895FA001C4176 /* Domain */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		4CD0E83E30A8974C001C4176 /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4CD0E84130A89B6D001C4176 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +89,13 @@
 		4CD0E80030A849A1001C4176 = {
 			isa = PBXGroup;
 			children = (
+				4CD0E84130A89B6D001C4176 /* Shared */,
+				4CD0E83E30A8974C001C4176 /* Resources */,
+				4CD0E82830A895FA001C4176 /* Domain */,
+				4CD0E82030A84D77001C4176 /* Data */,
+				4CD0E81930A84B54001C4176 /* Feature */,
+				4CD0E81830A84B4E001C4176 /* Core */,
+				4CD0E81730A84B43001C4176 /* App */,
 				4CD0E80B30A849A2001C4176 /* The Book Lounge */,
 				4CD0E80A30A849A2001C4176 /* Products */,
 			);
@@ -62,6 +126,13 @@
 			);
 			fileSystemSynchronizedGroups = (
 				4CD0E80B30A849A2001C4176 /* The Book Lounge */,
+				4CD0E81730A84B43001C4176 /* App */,
+				4CD0E81830A84B4E001C4176 /* Core */,
+				4CD0E81930A84B54001C4176 /* Feature */,
+				4CD0E82030A84D77001C4176 /* Data */,
+				4CD0E82830A895FA001C4176 /* Domain */,
+				4CD0E83E30A8974C001C4176 /* Resources */,
+				4CD0E84130A89B6D001C4176 /* Shared */,
 			);
 			name = "The Book Lounge";
 			packageProductDependencies = (
